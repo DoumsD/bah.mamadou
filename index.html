@@ -56,6 +56,46 @@ footer{text-align:center;padding:24px;color:var(--doux)}
 @media (max-width:480px){.panneau .grille{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 nav{flex-wrap:wrap;justify-content:center;gap:10px 24px;overflow:visible;padding:16px 28px}
+.grand{font-size:clamp(2.6rem,6vw,4rem);line-height:1.15;margin:16px 0 8px}
+.texte{margin-top:36px;padding:clamp(24px,4vw,46px);border-radius:40px;font-size:1.15rem;line-height:1.8}
+.texte p:last-child{margin:0}
+.texte strong{color:var(--clair);font-weight:800}
+.etape{border-radius:40px;padding:32px}
+.date{display:inline-block;padding:8px 16px;margin-bottom:16px;border-radius:30px;background:linear-gradient(100deg,var(--violet),var(--rose));font-size:.85rem;font-weight:800}
+.etape h3{font-size:1.3rem;line-height:1.35}
+.lieu{color:var(--doux);font-weight:800;margin-top:10px}
+.exp{border-radius:30px}
+.exp::before{content:"";display:block;height:4px;margin-bottom:20px;border-radius:4px;background:linear-gradient(90deg,var(--rose),var(--violet),#22d3ee)}
+.large{margin-top:28px}
+.tete{display:flex;gap:14px;margin-bottom:22px}
+.ico{flex:none;width:52px;height:52px;display:grid;place-items:center;font-size:1.5rem;border-radius:16px;background:var(--verre);border:1px solid var(--trait)}
+.tete .date{margin:0 4px 8px 0;text-transform:uppercase}
+.date.cyan{background:#0e7490}
+.date.orange{background:#c2410c}
+.puce{display:inline-block;padding:7px 14px;border-radius:30px;border:1px solid var(--trait);font-size:.85rem;font-weight:800}
+.tete .lieu{margin:0}
+.colonnes{columns:2 320px;column-gap:40px}
+.colonnes li{break-inside:avoid;margin-bottom:8px}
+.blocs{list-style:none;padding:0}
+.blocs li{padding:12px 14px;margin-bottom:10px;border-radius:14px;background:var(--verre);border-left:3px solid #22d3ee}
+.blocs.orange-b li{border-left-color:#fb923c}
+#m-stage1,#m-alt{width:min(890px,94vw);max-height:92vh;border-radius:30px}
+#m-stage1 h2,#m-alt h2{font-size:clamp(1.5rem,4vw,2rem);line-height:1.2;margin-right:52px}
+.croix{float:right;width:40px;height:40px;border-radius:12px;border:1px solid var(--trait);background:var(--verre);color:var(--texte);font-size:1.1rem;cursor:pointer}
+.bloc{margin-top:14px;padding:18px;border-radius:18px;background:var(--verre);border:1px solid var(--trait)}
+#m-stage1 .bloc h4,#m-alt .bloc h4{margin:0 0 10px;color:var(--clair);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+.bloc p,.bloc ul{margin:0;font-size:.92rem;color:var(--doux)}
+.bloc ul{padding-left:18px}
+.blocs.rose-b li{border-left-color:var(--rose)}
+.fiche{width:min(890px,94vw);max-height:92vh;border-radius:30px}
+.fiche h2{font-size:clamp(1.5rem,4vw,2rem);line-height:1.2;margin-right:52px}
+.fiche .bloc h4{margin:0 0 10px;color:var(--clair);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+.duo2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));column-gap:14px}
+.fiche .tags{margin:0}
+.synthese{margin-top:28px;text-align:center;border-radius:30px}
+.synthese table{background:#fff;color:#14141c;font-size:.8rem;min-width:860px;margin:14px 0}
+.synthese th,.synthese td{border-color:#777;padding:8px}
+.synthese .groupe{text-align:center;font-weight:800;background:#e8e5ef}
 </style>
 </head>
 <body>
@@ -71,9 +111,9 @@ nav{flex-wrap:wrap;justify-content:center;gap:10px 24px;overflow:visible;padding
   <div>
     <span class="pastille">Portfolio professionnel</span>
     <h1>MAMADOU<br>BAH</h1>
-    <h3 class="titre">Étudiant en BTS Services Informatiques aux Organisations, en alternance</h3>
-    <p class="option">Option Solutions d’Infrastructure, Systèmes et Réseaux</p>
-    <p class="doux">En alternance chez Crédit Agricole Immobilier à Toulouse, orienté systèmes, réseaux et cybersécurité.</p>
+    <h3 class="titre">Technicien informatique N1/N2</h3>
+    <p class="option">Étudiant en BTS SIO, option SISR, en alternance</p>
+    <p class="doux">Support utilisateurs, déploiement de postes et résolution d’incidents chez Crédit Agricole Immobilier, à Toulouse.</p>
     <a class="btn" href="#apropos">✨ À propos de moi</a>
     <a class="btn vide" href="#parcours">💫 Voir mon parcours</a>
   </div>
@@ -91,10 +131,14 @@ nav{flex-wrap:wrap;justify-content:center;gap:10px 24px;overflow:visible;padding
 
 <!-- ===== À PROPOS ===== -->
 <section id="apropos">
-  <h2>À propos de moi</h2>
-  <p>Actuellement en 2ᵉ année de BTS SIO option SISR au lycée Ozenne, en alternance chez Crédit Agricole Immobilier (Toulouse), je m’oriente vers l’administration des systèmes, les infrastructures réseau et la cybersécurité. Mon objectif est d’atteindre un Bac+5 pour devenir architecte réseau ou ingénieur cybersécurité.</p>
-  <p>Après un Bac STI2D et un passage en BUT Réseaux et Télécommunications, j’ai acquis des bases en adressage IP, routage, VLAN, virtualisation et services Windows Server, ainsi qu’en Python et Bash.</p>
-  <p>Mes expériences professionnelles m’ont appris la rigueur, l’organisation, l’autonomie et le travail en équipe.</p>
+  <span class="pastille">À propos</span>
+  <h2 class="grand">À propos de moi</h2>
+  <p class="doux">Mon profil, mon métier actuel et mes objectifs professionnels.</p>
+  <div class="carte texte">
+    <p>Actuellement <strong>technicien informatique N1/N2</strong> en alternance chez Crédit Agricole Immobilier à Toulouse, je prépare en 2ᵉ année le <strong>BTS Services Informatiques aux Organisations</strong>, option <strong>Solutions d’Infrastructure, Systèmes et Réseaux (SISR)</strong>, au lycée Ozenne.</p>
+    <p>Rigoureux, organisé et autonome, j’aime comprendre le fonctionnement des systèmes et des réseaux, et aider les utilisateurs à résoudre leurs problèmes.</p>
+    <p>Au quotidien, je configure et déploie des postes, j’assure le support et je résous des incidents. Je souhaite poursuivre mes études jusqu’à un niveau Bac+5 et évoluer vers les systèmes, les réseaux et la cybersécurité.</p>
+  </div>
   <div class="grille">
     <div class="carte"><h3>Compétences techniques</h3><p>DHCP, DNS, Active Directory, Web, FTP, Python, Bash, C, HTML et CSS</p></div>
     <div class="carte"><h3>Savoir-être</h3><p>Rigoureux, organisé, autonome, esprit d’équipe</p></div>
@@ -104,40 +148,37 @@ nav{flex-wrap:wrap;justify-content:center;gap:10px 24px;overflow:visible;padding
 
 <!-- ===== PARCOURS : copiez un bloc <div> pour ajouter une étape ===== -->
 <section id="parcours">
-  <h2>Mon parcours</h2>
-  <div class="parcours">
-    <div><p class="doux">2023 - 2024</p><h3>Bac STI2D</h3><p>Lycée Gustave Eiffel (33)</p></div>
-    <div><p class="doux">2024 - 2025</p><h3>BUT Réseaux et Télécommunications</h3><p>IUT de Blagnac (31)</p></div>
-    <div><p class="doux">Depuis 2025</p><h3>BTS SIO (SISR), 2ᵉ année</h3><p>Lycée Ozenne, en alternance</p></div>
+  <span class="pastille">Parcours</span>
+  <h2 class="grand">Mon parcours</h2>
+  <p class="doux">Mon parcours académique et les étapes importantes de ma formation.</p>
+  <div class="grille">
+    <article class="carte etape"><span class="date">2023 – 2024</span><h3>Bac STI2D</h3><p class="lieu">Lycée Gustave Eiffel (33)</p><p class="doux">Une formation technologique qui m’a donné des bases scientifiques et une logique technique.</p></article>
+    <article class="carte etape"><span class="date">2024 – 2025</span><h3>BUT Réseaux et Télécommunications</h3><p class="lieu">IUT de Blagnac (31)</p><p class="doux">Découverte des réseaux et des télécommunications : adressage IP, routage et configuration d’équipements.</p></article>
+    <article class="carte etape"><span class="date">Depuis 2025</span><h3>BTS SIO (SISR)</h3><p class="lieu">Lycée Ozenne, en alternance</p><p class="doux">Administration des systèmes et des réseaux, virtualisation et sécurisation des environnements informatiques.</p></article>
   </div>
 </section>
 
 <!-- ===== STAGES ===== -->
 <section id="experiences">
-  <h2>Mes expériences professionnelles</h2>
-  <div class="grille">
-    <article class="carte">
-      <p class="doux">Depuis septembre 2026</p>
-      <h3>Alternant technicien informatique, Crédit Agricole Immobilier</h3>
-      <ul><li>Configuration et déploiement de postes</li><li>Support de niveaux 1 et 2</li><li>Résolution d’incidents</li></ul>
-      <div class="tags"><span>Déploiement</span><span>Support N1/N2</span></div>
+  <span class="pastille">Expériences</span>
+  <h2 class="grand">Mes expériences professionnelles</h2>
+  <p class="doux">Mon alternance et mon stage en informatique, ainsi que mes expériences en restauration, commerce et intérim.</p>
+  <article class="carte exp large">
+    <div class="tete"><span class="ico">💼</span><div><span class="date ">Expérience regroupée</span> <span class="puce">2022 – 2025</span><h3>Restauration, commerce et intérim</h3><p class="lieu">McDonald’s et missions d’intérim</p></div></div>
+    <ul class="colonnes"><li>Service en caisse et en salle, prise de commandes</li><li>Gestion des stocks et respect des normes d’hygiène</li><li>Réception et contrôle des marchandises</li><li>Employé libre-service</li><li>Montage d’échafaudages</li><li>Travail en équipe, organisation et rigueur</li></ul>
+  </article>
+  <div class="grille duo">
+    <article class="carte exp">
+      <div class="tete"><span class="ico">🎧</span><div><span class="date cyan">Alternance</span> <span class="puce">Depuis sept. 2026</span><h3>Crédit Agricole Immobilier</h3><p class="lieu">Technicien informatique N1/N2 • Toulouse</p></div></div>
+      <ul class="blocs cyan-b"><li>Configuration et déploiement de postes</li><li>Support aux utilisateurs de niveaux 1 et 2</li><li>Résolution d’incidents</li></ul>
+      <div class="tags"><span>Support N1/N2</span><span>Déploiement</span><span>Incidents</span></div>
+      <button class="btn" data-ouvre="m-alt">✨ Voir une mission</button>
     </article>
-    <article class="carte">
-      <p class="doux">Stage</p>
-      <h3>Médiathèque Jean Vautrin, Gradignan</h3>
-      <ul><li>Accompagnement des usagers à l’Espace Public Numérique (EPN)</li><li>Maintenance matérielle : SSD, RAM, démontage de PC Lenovo et HP</li><li>Déploiement de Windows 11 et transferts de données</li></ul>
-      <div class="tags"><span>Windows 11</span><span>Matériel</span><span>Support</span></div>
-      <button class="btn" data-ouvre="m-stage1">Voir une mission</button>
-    </article>
-    <article class="carte">
-      <p class="doux">CDI</p>
-      <h3>Employé polyvalent, McDonald’s</h3>
-      <ul><li>Service en caisse</li><li>Travail en équipe</li></ul>
-    </article>
-    <article class="carte">
-      <p class="doux">2022 - 2025</p>
-      <h3>Missions d’intérim</h3>
-      <ul><li>Montage d’échafaudages</li><li>Employé libre-service</li><li>Réception et contrôle des marchandises</li></ul>
+    <article class="carte exp">
+      <div class="tete"><span class="ico">💻</span><div><span class="date orange">Stage IT</span> <span class="puce">Stage</span><h3>Médiathèque Jean Vautrin</h3><p class="lieu">Support et maintenance • Gradignan</p></div></div>
+      <ul class="blocs orange-b"><li>Accompagnement des usagers à l’Espace Public Numérique</li><li>Maintenance matérielle : SSD, RAM, PC Lenovo et HP</li><li>Déploiement de Windows 11 et transferts de données</li></ul>
+      <div class="tags"><span>Windows 11</span><span>Matériel</span><span>Support</span><span>Maintenance</span></div>
+      <button class="btn" data-ouvre="m-stage1">✨ Voir une mission</button>
     </article>
   </div>
 </section>
@@ -152,60 +193,82 @@ nav{flex-wrap:wrap;justify-content:center;gap:10px 24px;overflow:visible;padding
 
 <!-- ===== PROJETS ===== -->
 <section id="projets">
-  <h2>Mes projets</h2>
-  <div class="grille">
-    <article class="carte">
-      <h3>Sécurisation et portail captif pfSense</h3>
-      <p>Simulation d’un réseau de médiathèque avec séparation des accès public et privé.</p>
+  <span class="pastille">Projets</span>
+  <h2 class="grand">Mes projets</h2>
+  <p class="doux">Projets techniques en systèmes, réseaux et automatisation.</p>
+  <div class="grille duo">
+    <article class="carte exp">
+      <div class="tete"><span class="ico">🌐</span><div><span class="date ">Projet 1</span> <span class="puce">Serveur web</span><h3>Serveur web sécurisé en DMZ (GSB Frais)</h3><p class="lieu">Héberger une application web à l’écart du réseau interne.</p></div></div>
+      <p>TP de BTS SIO réalisé sur Proxmox autour de l’application GSB Frais.</p>
+      <ul class="blocs rose-b"><li>Serveur Apache2, MariaDB et PHP</li><li>HTTPS avec une autorité de certification interne</li><li>Filtrage pfSense, DNS et transfert SFTP</li></ul>
+      <div class="tags"><span>Proxmox</span><span>Apache2</span><span>MariaDB</span><span>HTTPS</span><span>pfSense</span></div>
+      <button class="btn" data-ouvre="m-projet1">🚀 Voir le projet</button>
+    </article>
+    <article class="carte exp">
+      <div class="tete"><span class="ico">🗂️</span><div><span class="date cyan">Projet 2</span> <span class="puce">Gestion de parc</span><h3>GLPI relié à l’Active Directory</h3><p class="lieu">Centraliser les comptes et l’inventaire du parc.</p></div></div>
+      <p>TP de BTS SIO : connexion de GLPI à l’annuaire du domaine, puis déploiement de l’agent.</p>
+      <ul class="blocs cyan-b"><li>Annuaire LDAP vers le contrôleur de domaine</li><li>Comptes de service dédiés dans une OU</li><li>Déploiement de l’agent GLPI par GPO (en test)</li></ul>
+      <div class="tags"><span>GLPI</span><span>LDAP</span><span>Active Directory</span><span>GPO</span></div>
+      <button class="btn" data-ouvre="m-projet2">🚀 Voir le projet</button>
+    </article>
+    <article class="carte exp">
+      <div class="tete"><span class="ico">🛡️</span><div><span class="date orange">Projet 3</span> <span class="puce">Filtrage</span><h3>Sécurisation et portail captif pfSense</h3><p class="lieu">Contrôler l’accès au réseau.</p></div></div>
+      <p>Maquette simulant le réseau d’une médiathèque.</p>
+      <ul class="blocs orange-b"><li>Séparation des réseaux public et privé</li><li>Portail captif et proxy Squid</li><li>Règles LAN avec blocage par défaut</li></ul>
       <div class="tags"><span>pfSense</span><span>Squid</span><span>Pare-feu</span></div>
-      <button class="btn" data-ouvre="m-pfsense">Voir le projet</button>
+      <button class="btn" data-ouvre="m-pfsense">🚀 Voir le projet</button>
     </article>
-    <article class="carte">
-      <h3>Script PowerShell de déploiement et maintenance</h3>
-      <p>Menu interactif d’installation par profil et mise à jour des logiciels.</p>
+    <article class="carte exp">
+      <div class="tete"><span class="ico">⚙️</span><div><span class="date ">Projet 4</span> <span class="puce">Automatisation</span><h3>Script PowerShell de déploiement et maintenance</h3><p class="lieu">Uniformiser la préparation des postes.</p></div></div>
+      <p>Outil à menu interactif pour installer les postes selon leur usage.</p>
+      <ul class="blocs rose-b"><li>Profils PC Gamer, Médiathèque et Particulier</li><li>Installation profilée des logiciels</li><li>Mise à jour automatique</li></ul>
       <div class="tags"><span>PowerShell</span><span>Windows</span><span>Automatisation</span></div>
-      <button class="btn" data-ouvre="m-script">Voir le projet</button>
-    </article>
-    <article class="carte">
-      <h3>Serveur web sécurisé en DMZ (GSB Frais)</h3>
-      <p>Apache, MariaDB, PHP et HTTPS avec une autorité de certification interne.</p>
-      <div class="tags"><span>Linux</span><span>pfSense</span><span>Proxmox</span></div>
-      <button class="btn" data-ouvre="m-projet1">Voir le projet</button>
-    </article>
-    <article class="carte">
-      <h3>GLPI relié à l’Active Directory</h3>
-      <p>Annuaire LDAP et déploiement de l’agent GLPI.</p>
-      <div class="tags"><span>GLPI</span><span>LDAP</span><span>Active Directory</span></div>
-      <button class="btn" data-ouvre="m-projet2">Voir le projet</button>
+      <button class="btn" data-ouvre="m-script">🚀 Voir le projet</button>
     </article>
   </div>
 </section>
 
 <!-- ===== VEILLE ===== -->
 <section id="veille">
-  <h2>Veille technologique : [votre sujet]</h2>
-  <p><strong>[Votre problématique sous forme de question ?]</strong></p>
-  <div class="grille">
-    <article class="carte"><h3>[Titre de l’article]</h3><p class="doux">[Source, date]</p><p>[Résumé avec vos mots.]</p><a href="#">Lire l’article</a></article>
-    <article class="carte"><h3>[Titre de l’article]</h3><p class="doux">[Source, date]</p><p>[Résumé avec vos mots.]</p><a href="#">Lire l’article</a></article>
+  <span class="pastille">Veille techno</span>
+  <h2 class="grand">Veille technologique — IA générative et support informatique</h2>
+  <p class="doux">Cette veille porte sur la place de l’IA générative dans le support aux utilisateurs et sur son effet sur le métier de technicien.</p>
+  <div class="carte"><p style="margin:0"><strong>Comment l’IA générative transforme-t-elle le métier de technicien support N1/N2 ?</strong></p></div>
+  <div class="grille duo">
+    <article class="carte exp">
+      <div class="tete"><span class="ico">📘</span><div><h3>Optimisation du support avec l’IA générative</h3><p class="lieu">Cigref et Cast · 2026</p></div></div>
+      <p>Le groupe de travail voit dans l’IA générative un moyen de réduire le volume de tickets, d’accélérer la résolution et d’améliorer la qualité du support. Les techniciens doivent acquérir de nouvelles compétences.</p>
+      <a href="https://www.cigref.fr/wp/wp-content/uploads/2026/03/Do-Tank_Cigref-Cast_GT5_Optimisation-du-support.pdf" target="_blank" rel="noopener"><strong>Lire l’article →</strong></a>
+    </article>
+    <article class="carte exp">
+      <div class="tete"><span class="ico">🤖</span><div><h3>IA générative et help desk externalisé</h3><p class="lieu">RelationClientMag · mai 2026 (article de marque)</p></div></div>
+      <p>Les agents conversationnels peuvent traiter des demandes courantes, comme les mots de passe ou les accès, et laisser aux techniciens les interventions plus complexes.</p>
+      <a href="https://www.relationclientmag.fr/brandvoice/ia-generative-et-help-desk-externalise-comment-lintelligence-artificielle-redefinit-le-support-utilisateur" target="_blank" rel="noopener"><strong>Lire l’article →</strong></a>
+    </article>
+    <article class="carte exp">
+      <div class="tete"><span class="ico">⚙️</span><div><h3>Support technique IA : ce qu’il fait vraiment en 2026</h3><p class="lieu">eesel AI (éditeur d’une solution) · 2026</p></div></div>
+      <p>L’IA convient surtout aux demandes répétitives. L’humain reste meilleur sur les incidents inédits, la sécurité et les pannes matérielles.</p>
+      <a href="https://www.eesel.ai/fr/blog/support-technique-ia" target="_blank" rel="noopener"><strong>Lire l’article →</strong></a>
+    </article>
+    <article class="carte exp">
+      <div class="tete"><span class="ico">📊</span><div><h3>Help desk IA pour PME : comparatif 2026</h3><p class="lieu">IT Systèmes (prestataire) · 2026</p></div></div>
+      <p>Le comparatif distingue les services gérés avec agent IA des logiciels. Dans l’offre du prestataire, un technicien valide les actions sensibles.</p>
+      <a href="https://www.itsystemes.fr/articles/help-desk-ia-pme-comparatif-2026" target="_blank" rel="noopener"><strong>Lire l’article →</strong></a>
+    </article>
   </div>
-  <h3 style="margin-top:28px">Conclusion</h3>
-  <p>[Votre réponse à la problématique.]</p>
+  <div class="carte" style="margin-top:18px"><h3>Conclusion</h3><p style="margin:0">L’IA générative peut prendre en charge une partie des demandes répétitives du niveau 1. Le technicien garde un rôle essentiel pour les incidents inhabituels, les pannes matérielles, la sécurité et la validation des actions sensibles. Le métier évolue donc vers le diagnostic, le contrôle des réponses de l’IA et l’accompagnement des utilisateurs.</p></div>
 </section>
 
 <!-- ===== COMPÉTENCES ===== -->
 <section id="competences">
-  <h2>Tableau de compétences</h2>
-  <p>Cochez les compétences mobilisées par chaque réalisation.</p>
-  <div class="defile">
-    <table>
-      <tr><th>Réalisation</th><th>Gérer le patrimoine</th><th>Répondre aux incidents</th><th>Travailler en mode projet</th></tr>
-      <tr><td>GSB Frais</td><td>[✓]</td><td>[✓]</td><td>[✓]</td></tr>
-      <tr><td>GLPI / LDAP</td><td>[✓]</td><td>[✓]</td><td>[✓]</td></tr>
-    </table>
+  <span class="pastille">Compétences</span>
+  <h2 class="grand">Tableau de compétences</h2>
+  <p class="doux">Les compétences développées à travers mes projets et mes expériences professionnelles.</p>
+  <div class="carte synthese">
+    <h3>Tableau de synthèse des réalisations professionnelles</h3>
+    <div class="defile"><table><tr><th>Réalisation</th><th>Gérer le patrimoine informatique</th><th>Répondre aux incidents et aux demandes d’assistance et d’évolution</th><th>Développer la présence en ligne de l’organisation</th><th>Travailler en mode projet</th><th>Mettre à disposition des utilisateurs un service informatique</th><th>Organiser son développement professionnel</th></tr><tr><td colspan="7" class="groupe">Réalisations en cours de formation</td></tr><tr><td>Serveur web sécurisé en DMZ (GSB Frais)</td><td>X</td><td></td><td></td><td>X</td><td>X</td><td></td></tr><tr><td>Annuaire LDAP GLPI et Active Directory</td><td>X</td><td>X</td><td></td><td></td><td>X</td><td></td></tr><tr><td>Portail captif et filtrage pfSense</td><td>X</td><td></td><td></td><td></td><td>X</td><td></td></tr><tr><td>Script PowerShell de déploiement et maintenance</td><td>X</td><td></td><td></td><td></td><td>X</td><td></td></tr><tr><td>Création du portfolio</td><td></td><td></td><td>X</td><td></td><td></td><td>X</td></tr><tr><td colspan="7" class="groupe">Réalisations en milieu professionnel, première année</td></tr><tr><td>Maintenance matérielle et déploiement de Windows 11 (médiathèque)</td><td>X</td><td>X</td><td></td><td></td><td>X</td><td></td></tr><tr><td>Accompagnement des usagers de l’EPN</td><td></td><td>X</td><td></td><td></td><td>X</td><td></td></tr><tr><td colspan="7" class="groupe">Réalisations en milieu professionnel, seconde année</td></tr><tr><td>Configuration et déploiement de postes (Crédit Agricole Immobilier)</td><td>X</td><td></td><td></td><td></td><td>X</td><td></td></tr><tr><td>Support N1/N2 et résolution d’incidents</td><td></td><td>X</td><td></td><td></td><td>X</td><td></td></tr></table></div>
+    <a class="btn" href="tableau-competences.xlsx" download>📥 Télécharger le tableau</a>
   </div>
-  <!-- Placez votre fichier Excel à côté de index.html -->
-  <a class="btn" href="tableau-competences.xlsx" download>Télécharger le tableau</a>
 </section>
 
 <!-- ===== CONTACT ===== -->
@@ -219,37 +282,67 @@ nav{flex-wrap:wrap;justify-content:center;gap:10px 24px;overflow:visible;padding
 
 <!-- ===== FENÊTRES DE DÉTAIL ===== -->
 <dialog id="m-stage1">
-  <h2>Maintenance et préparation de postes</h2>
-  <h4>Contexte</h4><p>Stage à la médiathèque Jean Vautrin de Gradignan.</p>
-  <h4>Réalisation</h4><ul><li>Ajout ou remplacement de SSD et de RAM sur des PC Lenovo et HP</li><li>Déploiement de Windows 11</li><li>Transfert des données</li></ul>
-  <form method="dialog"><button class="btn">Fermer</button></form>
-</dialog>
-<dialog id="m-projet1">
-  <h2>Serveur web sécurisé en DMZ</h2>
-  <h4>Objectif</h4><p>[À compléter]</p>
-  <h4>Réalisation</h4><p>[À compléter]</p>
-  <h4>Résultats et tests</h4><p>[À compléter]</p>
-  <form method="dialog"><button class="btn">Fermer</button></form>
-</dialog>
-<dialog id="m-projet2">
-  <h2>GLPI relié à l’Active Directory</h2>
-  <h4>Objectif</h4><p>[À compléter]</p>
-  <h4>Réalisation</h4><p>[À compléter]</p>
-  <h4>Résultats et tests</h4><p>[À compléter]</p>
-  <form method="dialog"><button class="btn">Fermer</button></form>
+  <form method="dialog"><button class="croix" aria-label="Fermer">✕</button></form>
+  <h2>Préparation et remise en service de postes informatiques</h2>
+  <div class="bloc"><h4>Contexte</h4><p>Dans le cadre de mon stage à la médiathèque Jean Vautrin de Gradignan, j’ai participé à la maintenance et à la préparation de postes informatiques, ainsi qu’à l’accompagnement des usagers de l’Espace Public Numérique (EPN).</p></div>
+  <div class="bloc"><h4>Mission réalisée</h4><p>J’ai travaillé sur le matériel de PC Lenovo et HP (démontage, SSD, RAM), déployé Windows 11 et transféré des données.</p></div>
+  <div class="bloc"><h4>Activités réalisées</h4><ul><li>Démontage de PC Lenovo et HP</li><li>Intervention sur les disques SSD et la mémoire RAM</li><li>Déploiement de Windows 11</li><li>Transfert de données</li><li>Accompagnement des usagers de l’EPN</li></ul></div>
+  <div class="bloc"><h4>Compétences développées</h4><ul><li>Maintenance matérielle</li><li>Installation de postes informatiques</li><li>Assistance aux utilisateurs</li><li>Méthode et organisation</li></ul></div>
+  <div class="bloc"><h4>Bilan</h4><p>Ce stage m’a permis de pratiquer la maintenance et la préparation de postes dans un environnement réel, et d’apprendre à accompagner des utilisateurs.</p></div>
 </dialog>
 
-<dialog id="m-pfsense">
-  <h2>Sécurisation et portail captif pfSense</h2>
-  <h4>Objectif</h4><p>Sécuriser et contrôler l’accès au réseau, sur une maquette simulant celui d’une médiathèque.</p>
-  <h4>Réalisation</h4><ul><li>Segmentation entre réseau public et réseau privé</li><li>Portail captif et proxy Squid</li><li>Règles de pare-feu LAN : DNS autorisé, accès à un site unique, blocage par défaut</li></ul>
-  <form method="dialog"><button class="btn">Fermer</button></form>
+<dialog id="m-alt">
+  <form method="dialog"><button class="croix" aria-label="Fermer">✕</button></form>
+  <h2>Déploiement de postes et support aux utilisateurs</h2>
+  <div class="bloc"><h4>Contexte</h4><p>Dans le cadre de mon alternance chez Crédit Agricole Immobilier à Toulouse, j’interviens en tant que technicien informatique N1/N2 auprès des utilisateurs.</p></div>
+  <div class="bloc"><h4>Mission réalisée</h4><p>Je configure et déploie les postes de travail, j’assiste les utilisateurs et je traite leurs incidents.</p></div>
+  <div class="bloc"><h4>Activités réalisées</h4><ul><li>Configuration de postes de travail</li><li>Déploiement des postes</li><li>Support aux utilisateurs de niveaux 1 et 2</li><li>Résolution d’incidents</li></ul></div>
+  <div class="bloc"><h4>Compétences développées</h4><ul><li>Préparation de postes informatiques</li><li>Diagnostic et résolution de pannes</li><li>Communication avec les utilisateurs</li><li>Organisation et autonomie</li></ul></div>
+  <div class="bloc"><h4>Bilan</h4><p>Cette alternance me permet de développer mon expérience du support en entreprise, depuis la préparation du poste jusqu’à la résolution des incidents.</p></div>
 </dialog>
-<dialog id="m-script">
+<dialog id="m-projet1" class="fiche">
+  <form method="dialog"><button class="croix" aria-label="Fermer">✕</button></form>
+  <h2>Serveur web sécurisé en DMZ (GSB Frais)</h2>
+  <div class="duo2">
+    <div class="bloc"><h4>Objectif</h4><p>Héberger l’application GSB Frais sur un serveur web sécurisé, placé en DMZ.</p></div>
+    <div class="bloc"><h4>Réalisation</h4><p>Serveur Apache2, MariaDB et PHP monté sur Proxmox, avec transfert des fichiers en SFTP.</p></div>
+    <div class="bloc"><h4>Sécurité &amp; architecture</h4><p>Placement en DMZ, filtrage par pfSense, résolution DNS et HTTPS avec une autorité de certification interne.</p></div>
+    <div class="bloc"><h4>Résultats</h4><p>[À compléter : tests effectués et résultats obtenus]</p></div>
+  </div>
+  <div class="bloc"><h4>Compétences développées</h4><div class="tags"><span>Administration Linux</span><span>Services web</span><span>Sécurisation</span><span>Virtualisation</span></div></div>
+</dialog>
+<dialog id="m-projet2" class="fiche">
+  <form method="dialog"><button class="croix" aria-label="Fermer">✕</button></form>
+  <h2>GLPI relié à l’Active Directory</h2>
+  <div class="duo2">
+    <div class="bloc"><h4>Objectif</h4><p>Centraliser les comptes et l’inventaire du parc avec GLPI et l’Active Directory.</p></div>
+    <div class="bloc"><h4>Réalisation</h4><p>Configuration d’un annuaire LDAP dans GLPI vers le contrôleur de domaine, puis préparation du déploiement de l’agent par GPO.</p></div>
+    <div class="bloc"><h4>Sécurité &amp; architecture</h4><p>Contrôleur de domaine interrogé en LDAP, avec des comptes de service placés dans une OU dédiée.</p></div>
+    <div class="bloc"><h4>Résultats</h4><p>La connexion LDAP fonctionne. La remontée automatique des machines par l’agent est en test.</p></div>
+  </div>
+  <div class="bloc"><h4>Compétences développées</h4><div class="tags"><span>Administration GLPI</span><span>Active Directory</span><span>GPO</span><span>Diagnostic</span></div></div>
+</dialog>
+<dialog id="m-pfsense" class="fiche">
+  <form method="dialog"><button class="croix" aria-label="Fermer">✕</button></form>
+  <h2>Sécurisation et portail captif pfSense</h2>
+  <div class="duo2">
+    <div class="bloc"><h4>Objectif</h4><p>Contrôler et sécuriser l’accès au réseau sur une maquette de médiathèque.</p></div>
+    <div class="bloc"><h4>Réalisation</h4><p>Mise en place d’un portail captif, d’un proxy Squid et de règles de pare-feu.</p></div>
+    <div class="bloc"><h4>Sécurité &amp; architecture</h4><p>Réseaux public et privé séparés. Sur le LAN : DNS autorisé, accès à un site unique et blocage par défaut.</p></div>
+    <div class="bloc"><h4>Résultats</h4><p>[À compléter : tests effectués et résultats obtenus]</p></div>
+  </div>
+  <div class="bloc"><h4>Compétences développées</h4><div class="tags"><span>Pare-feu</span><span>Segmentation</span><span>Proxy</span><span>Tests réseau</span></div></div>
+</dialog>
+<dialog id="m-script" class="fiche">
+  <form method="dialog"><button class="croix" aria-label="Fermer">✕</button></form>
   <h2>Script PowerShell de déploiement et maintenance</h2>
-  <h4>Objectif</h4><p>Accélérer et uniformiser la préparation des postes.</p>
-  <h4>Réalisation</h4><ul><li>Menu interactif</li><li>Profils : PC Gamer, PC Standard Médiathèque, PC Standard Particulier</li><li>Mise à jour automatique des logiciels</li></ul>
-  <form method="dialog"><button class="btn">Fermer</button></form>
+  <div class="duo2">
+    <div class="bloc"><h4>Objectif</h4><p>Accélérer et uniformiser la préparation et la maintenance des postes.</p></div>
+    <div class="bloc"><h4>Réalisation</h4><p>Script PowerShell à menu interactif, avec installation des logiciels et mise à jour automatique.</p></div>
+    <div class="bloc"><h4>Organisation</h4><p>Trois profils : PC Gamer, PC Standard Médiathèque et PC Standard Particulier.</p></div>
+    <div class="bloc"><h4>Résultats</h4><p>[À compléter : usage réel, tests et gain constaté]</p></div>
+  </div>
+  <div class="bloc"><h4>Compétences développées</h4><div class="tags"><span>PowerShell</span><span>Automatisation</span><span>Déploiement</span><span>Maintenance</span></div></div>
 </dialog>
 <footer>© 2026 Mamadou Bah</footer>
 
